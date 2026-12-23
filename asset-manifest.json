@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.6df9958e.css",
-    "main.js": "/portfolio/static/js/main.1e9e2f7c.js",
+    "main.js": "/portfolio/static/js/main.29b328f0.js",
     "static/media/simplecalculator.jpg": "/portfolio/static/media/simplecalculator.d0e8bde75594601337ff.jpg",
     "static/media/adarshsrsecschool.png": "/portfolio/static/media/adarshsrsecschool.4203dcbe62e8e17d7331.png",
     "static/media/myImage.jpg": "/portfolio/static/media/myImage.f243913529c7a96423f8.jpg",
@@ -31,10 +31,10 @@
     "static/media/javascript.png": "/portfolio/static/media/javascript.1ccd6ef9bb1f9c84ef00.png",
     "index.html": "/portfolio/index.html",
     "main.6df9958e.css.map": "/portfolio/static/css/main.6df9958e.css.map",
-    "main.1e9e2f7c.js.map": "/portfolio/static/js/main.1e9e2f7c.js.map"
+    "main.29b328f0.js.map": "/portfolio/static/js/main.29b328f0.js.map"
   },
   "entrypoints": [
     "static/css/main.6df9958e.css",
-    "static/js/main.1e9e2f7c.js"
+    "static/js/main.29b328f0.js"
   ]
 }
