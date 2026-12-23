@@ -8,7 +8,7 @@ const Home = () => {
   return (
     <div name="Home" className='text-white h-screen w-full bg-gradient-to-b from-black via-black to-gray-800' >
       <div className='max-w-screen-lg h-full mx-auto flex flex-col justify-center items-center px-4 md:flex-row'>
-        <div className='flex flex-col justify-center h-full'>
+        <div className='flex flex-col justify-center h-full w-full min-w-0 md:w-1/2'>
           {/* left/top content */}
           <h2 className='text-3xl font-bold sm:text-6xl'>
             I'm a 
@@ -26,9 +26,9 @@ const Home = () => {
           </h2>
 
           <p className='text-gray-500 py-4 max-w-md'>
-            I have 2+ years of Experience building and designing websites.
-            Currently, I love to work on web application using technologies like
-            React, TailWindCss and Bootstrap.
+            I have 4 years of experience in web design and enjoy creating
+            responsive, user-friendly websites with React, Tailwind CSS, and
+            Bootstrap.
           </p>
 
           <div>
@@ -42,8 +42,8 @@ const Home = () => {
         </div>
         
         {/* right/bottom content */}
-        <div>
-          <img src={myImage} alt="My Profile" className='h-[500px] w-[500px] rounded-xl mx-10 ' />
+        <div className='w-full md:w-1/2 flex justify-center'>
+          <img src={myImage} alt="My Profile" className='w-full max-w-[500px] aspect-square object-cover rounded-xl' />
         </div>
 
       </div>

@@ -7,11 +7,21 @@ const About = () => {
         <div className='pb-8'>
             <p className='text-4xl font-bold inline border-b-4 border-gray-500'>About</p>
         </div>
-        <p className='md:text-xl md:mt-20'>Meet Karan Singh, a talented 4th-year B.Tech CSE student at RPS Mahendargarh. With a diverse skill set, he has mastered HTML, CSS, JavaScript, Python, Java, C, C++, React, Bootstrap, and Tailwind CSS. A true tech enthusiast, he has also earned certifications in Intro to AI, Machine Learning, Ethical Hacking, Linux, and Database Management System from prestigious companies, institutions, and even the renowned ISRO.</p>
+        <p className='md:text-xl md:mt-8'>
+          I&apos;m Karan Singh, a DevOps Engineer with experience in cloud infrastructure,
+          Infrastructure as Code, and CI/CD. At NatWest Group, I work with GCP,
+          Terraform, and GitLab CI/CD to automate provisioning and support reliable
+          deployments. Previously, I worked with AWS at AmpleTrails and gained
+          experience in network engineering.
+        </p>
 
-        <br />
-
-        <p className='md:text-xl md:mt-10'>My proficiency in various programming languages and frameworks showcases his dedication to continuous growth and excellence. I seeks opportunities to leverage his skills for the greater good, aiming to make a meaningful impact in the world of technology. With my relentless spirit and determination, I am undoubtedly on the path to a promising and successful future in the realm of computer science and beyond.</p>
+        <p className='md:text-xl mt-6'>
+          I also have a background in front-end and responsive web design, using
+          HTML, CSS, JavaScript, React, Bootstrap, and Tailwind CSS. I hold a B.Tech
+          in Computer Science from RPS Group of Institutions. I enjoy solving
+          practical problems, collaborating with teams, and continuing to grow in
+          cloud, automation, and web technologies.
+        </p>
       </div>
     </div>
   )
